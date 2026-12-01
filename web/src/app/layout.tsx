@@ -7,6 +7,7 @@ import Footer from '@/components/Footer';
 import { AuthProvider } from '@/lib/auth';
 import { GoogleOAuthProvider } from '@react-oauth/google';
 import { FavoritesProvider } from '@/lib/favorites';
+import { Analytics } from '@vercel/analytics/next';
 
 const nunito = Nunito({
   variable: '--font-nunito',
@@ -31,6 +32,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             </FavoritesProvider>
           </AuthProvider>
         </GoogleOAuthProvider>
+        <Analytics />
       </body>
     </html>
   );
